@@ -1,6 +1,10 @@
 {
+  "buildCommand": "npx vite build",
+  "outputDirectory": "dist/public",
+  "framework": null,
+  "installCommand": "npm install",
   "rewrites": [
-    { "source": "/((?!assets|img|favicon|robots\\.txt|sitemap\\.xml).*)", "destination": "/index.html" }
+    { "source": "/((?!assets|img|favicon|apple-touch-icon|robots\\.txt|sitemap\\.xml).*)", "destination": "/index.html" }
   ],
   "headers": [
     {
