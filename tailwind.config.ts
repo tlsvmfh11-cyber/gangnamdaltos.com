@@ -75,6 +75,19 @@ export default {
           foreground: "hsl(var(--sidebar-accent-foreground) / <alpha-value>)",
           border: "var(--sidebar-accent-border)"
         },
+        gold: {
+          50: "#fdfce9",
+          100: "#fcfac5",
+          200: "#fbf18d",
+          300: "#f8e24c",
+          400: "#f3cd12",
+          500: "#e4b70e",
+          600: "#c48e0a",
+          700: "#9d660b",
+          800: "#825111",
+          900: "#6e4215",
+          950: "#402208",
+        },
         status: {
           online: "rgb(34 197 94)",
           away: "rgb(245 158 11)",
@@ -83,7 +96,8 @@ export default {
         },
       },
       fontFamily: {
-        sans: ["var(--font-sans)"],
+        sans: ['"Noto Sans KR"', "sans-serif"],
+        display: ['"Black Han Sans"', "sans-serif"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
       },
