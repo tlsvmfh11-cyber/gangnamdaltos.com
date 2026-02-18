@@ -1,45 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://gangnamdaltos.com/</loc>
-        <lastmod>2025-12-04</lastmod>
+        <lastmod>2026-02-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
-    </url>
-    <url>
-        <loc>https://gangnamdaltos.com/#sec1</loc>
-        <lastmod>2025-12-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://gangnamdaltos.com/#sec2</loc>
-        <lastmod>2025-12-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://gangnamdaltos.com/#sec3</loc>
-        <lastmod>2025-12-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>https://gangnamdaltos.com/#sec4</loc>
-        <lastmod>2025-12-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://gangnamdaltos.com/#sec5</loc>
-        <lastmod>2025-12-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://gangnamdaltos.com/#sec6</loc>
-        <lastmod>2025-12-04</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/cover.jpg</image:loc>
+            <image:title>강남 달토 달리는토끼 런닝레빗 - 강남 프리미엄 가라오케</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/1-1.jpg</image:loc>
+            <image:title>강남 달토 소개 - 기대 이상의 만족을 드리는 가라오케</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/1-2.jpg</image:loc>
+            <image:title>강남 달토 내부 - 500평 규모 프리미엄 가라오케 룸</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/4-1.jpg</image:loc>
+            <image:title>강남 달토 룸 환경 및 시설</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/4-2.jpg</image:loc>
+            <image:title>강남 달토 숙련된 매니저 서비스</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/4-3.jpg</image:loc>
+            <image:title>강남 달토 위치 - 삼정호텔 접근성</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/4-4.jpg</image:loc>
+            <image:title>강남 달토 투명한 가격 안내</image:title>
+        </image:image>
     </url>
 </urlset>

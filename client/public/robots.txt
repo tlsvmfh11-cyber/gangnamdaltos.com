@@ -1,18 +1,5 @@
 User-agent: *
 Allow: /
-
-# 허용할 경로들
 Allow: /img/
-Allow: /css/
-Allow: /js/
 
-# 차단할 경로들
-Disallow: /private/
-Disallow: /admin/
-Disallow: /temp/
-
-# 사이트맵 위치
 Sitemap: https://gangnamdaltos.com/sitemap.xml
-
-# 크롤링 지연 (초)
-Crawl-delay: 1
