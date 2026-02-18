@@ -8,31 +8,47 @@
         <priority>1.0</priority>
         <image:image>
             <image:loc>https://gangnamdaltos.com/img/cover.jpg</image:loc>
-            <image:title>강남 달토 달리는토끼 런닝레빗 - 강남 프리미엄 가라오케</image:title>
+            <image:title>강남 달토 달리는토끼 런닝레빗 - 강남 프리미엄 가라오케 메인</image:title>
         </image:image>
         <image:image>
             <image:loc>https://gangnamdaltos.com/img/1-1.jpg</image:loc>
-            <image:title>강남 달토 소개 - 기대 이상의 만족을 드리는 가라오케</image:title>
+            <image:title>강남 달토 소개 - 기대 이상의 만족을 드리는 프리미엄 가라오케</image:title>
         </image:image>
         <image:image>
             <image:loc>https://gangnamdaltos.com/img/1-2.jpg</image:loc>
-            <image:title>강남 달토 내부 - 500평 규모 프리미엄 가라오케 룸</image:title>
+            <image:title>강남 달토 내부 - 500평 규모 넓고 쾌적한 프리미엄 가라오케 룸</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/2-1.jpg</image:loc>
+            <image:title>강남 달토 시스템 - 기본 60분 T/C 운영 안내</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/2-2.jpg</image:loc>
+            <image:title>강남 달토 입장 안내 - 담당 부장 동행 및 기본 세팅</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/2-3.jpg</image:loc>
+            <image:title>강남 달토 투명한 가격 시스템 - 추가 요금 없는 운영</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://gangnamdaltos.com/img/2-4.jpg</image:loc>
+            <image:title>강남 달토 최신 음향 시설 및 위생 관리</image:title>
         </image:image>
         <image:image>
             <image:loc>https://gangnamdaltos.com/img/4-1.jpg</image:loc>
-            <image:title>강남 달토 룸 환경 및 시설</image:title>
+            <image:title>강남 달토 룸 환경 - 500평 규모 넓고 쾌적한 가라오케 시설</image:title>
         </image:image>
         <image:image>
             <image:loc>https://gangnamdaltos.com/img/4-2.jpg</image:loc>
-            <image:title>강남 달토 숙련된 매니저 서비스</image:title>
+            <image:title>강남 달토 매니저 서비스 - 경력 10~20년 숙련된 상주 부장</image:title>
         </image:image>
         <image:image>
             <image:loc>https://gangnamdaltos.com/img/4-3.jpg</image:loc>
-            <image:title>강남 달토 위치 - 삼정호텔 접근성</image:title>
+            <image:title>강남 달토 위치 - 강남역 삼정호텔 접근성 및 무료 주차</image:title>
         </image:image>
         <image:image>
             <image:loc>https://gangnamdaltos.com/img/4-4.jpg</image:loc>
-            <image:title>강남 달토 투명한 가격 안내</image:title>
+            <image:title>강남 달토 투명한 가격 안내 - 사전 비용 고지</image:title>
         </image:image>
     </url>
 </urlset>

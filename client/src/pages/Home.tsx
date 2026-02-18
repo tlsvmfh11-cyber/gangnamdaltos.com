@@ -227,7 +227,8 @@ function PriceSection() {
         <p className="text-base text-stone-200 mb-8"><strong>강남 달토 가격</strong>과 <strong>강남 달토 주대</strong>는 가장 많이 문의하시는 내용입니다. 달토는 가격 구조를 어렵게 만들지 않습니다. 모든 손님이 이해하기 쉽도록 T/C(기본 60분 단위) 를 기준으로 하고, 연장 시에도 동일하게 60분이 추가되는 방식으로 운영하고 있습니다. 이 구조가 가장 명확하고 깔끔해서 불필요한 오해나 부담을 줄여줍니다.</p>
         <div className="flex flex-col lg:flex-row xl:items-center gap-8 mb-20">
           <div className="lg:flex-1 h-full">
-            <table className="table-fixed w-full h-full text-center" aria-label="강남 달토 주대 가격표" data-testid="table-price">
+            <table className="table-fixed w-full h-full text-center" data-testid="table-price">
+              <caption className="sr-only">강남 달토 주대 가격표 - 1부, 2부, T/C 시간당, 연장, 선수, WT 금액 안내</caption>
               <thead>
                 <tr>
                   <th className="border-0 bg-transparent !border-none" scope="col"><span className="sr-only">항목</span></th>
@@ -532,7 +533,7 @@ function ReservationSection() {
             <p className="text-base text-stone-200">예약은 언제든지 가능하며, 늦은 시간에도 응대가 가능합니다. 정확한 안내, 부담 없는 상담, 그리고 손님 입장에서 편한 진행. 이 세 가지를 지키는 것이 <strong>달토</strong> 예약 서비스의 핵심입니다. 궁금한 점은 어떤 것이든 편하게 문의해주세요.</p>
           </div>
           <div>
-            <div className="h-full flex flex-col justify-center gap-3">
+            <address className="h-full flex flex-col justify-center gap-3 not-italic">
               <a href="tel:010-2303-3778" className="block mx-3 px-5 py-3 rounded-full bg-gold-600 text-black text-center text-lg font-bold" data-testid="link-phone" aria-label="강남 달토 전화 예약 010-2303-3778">
                 <Phone className="inline-block w-5 h-5 mr-2" />
                 전화번호 010-2303-3778
@@ -545,7 +546,7 @@ function ReservationSection() {
                 <MessageCircle className="inline-block w-5 h-5 mr-2" />
                 카카오톡 tlsgustlra
               </span>
-            </div>
+            </address>
           </div>
         </div>
       </div>
@@ -590,7 +591,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-stone-900 text-stone-200 bg-cover bg-center bg-top bg-fixed" style={{ backgroundImage: "url('/img/bg.jpg')" }}>
       <Header />
-      <main className="overflow-hidden pb-24" role="main">
+      <main className="overflow-hidden pb-24">
         <HeroSection />
         <IntroSection />
         <SystemSection />
